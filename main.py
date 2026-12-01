@@ -200,3 +200,9 @@ def consultar_usuario(email: str = Depends(verificar_token)):
         raise HTTPException(404, "Usuario no encontrado")
 
     return usuario
+
+@app.get("/desarrollado")
+def desarrollado():
+    return {
+        "mensaje": "Sistema desarrollado por el docente del curso."
+    }
